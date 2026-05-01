@@ -1,0 +1,4 @@
+Epoch,Train_PHQ9,Train_Intent,Train_Emotion,Train_Severity,W_PHQ9,W_Intent,W_Emotion,W_Severity,Val_MacroF1,Best?
+1,1.4707,1.7691,1.7525,1.0609,1.0,1.0,1.0,1.0,0.1337,BEST
+2,1.4107,1.2607,1.5671,1.0,1.0,1.0,1.0,1.0,0.1595,BEST
+3,1.3637,1.0389,1.3436,0.8321,1.0406,0.9199,1.0074,1.032,0.1887,BEST

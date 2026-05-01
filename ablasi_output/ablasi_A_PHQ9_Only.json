@@ -1,0 +1,288 @@
+{
+  "config": "A_PHQ9_Only",
+  "active_tasks": {
+    "intent": false,
+    "emotion": false,
+    "severity": false
+  },
+  "task_order": [
+    "phq9"
+  ],
+  "best_val_f1": 0.9168618751835942,
+  "test_phq": {
+    "macro_f1": 0.8891552676512171,
+    "micro_f1": 0.8780487804878049,
+    "weighted_f1": 0.8803022480092736,
+    "jaccard": 0.8860232945091514,
+    "hamming_loss": 0.018487705675725642,
+    "per_indicator": {
+      "Q1 Kurang Minat": {
+        "f1": 0.8475,
+        "precision": 0.8065,
+        "recall": 0.8929,
+        "support": 28
+      },
+      "Q2 Murung": {
+        "f1": 0.8583,
+        "precision": 0.811,
+        "recall": 0.9115,
+        "support": 113
+      },
+      "Q3 Gangguan Tidur": {
+        "f1": 0.9286,
+        "precision": 0.8966,
+        "recall": 0.963,
+        "support": 27
+      },
+      "Q4 Kurang Energi": {
+        "f1": 0.807,
+        "precision": 0.8519,
+        "recall": 0.7667,
+        "support": 30
+      },
+      "Q5 Gangguan Makan": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 26
+      },
+      "Q6 Rendah Diri": {
+        "f1": 0.7609,
+        "precision": 0.6731,
+        "recall": 0.875,
+        "support": 40
+      },
+      "Q7 Konsentrasi": {
+        "f1": 0.9143,
+        "precision": 0.9412,
+        "recall": 0.8889,
+        "support": 36
+      },
+      "Q8 Psikomotor": {
+        "f1": 0.9836,
+        "precision": 1.0,
+        "recall": 0.9677,
+        "support": 31
+      },
+      "Q9 Ideasi Bunuh Diri": {
+        "f1": 0.9023,
+        "precision": 0.9524,
+        "recall": 0.8571,
+        "support": 70
+      }
+    }
+  },
+  "test_aux": {},
+  "history": [
+    {
+      "epoch": 1,
+      "val_f1": 0.09503264825244674,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 2,
+      "val_f1": 0.1866545316135965,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 3,
+      "val_f1": 0.19587410031335908,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 4,
+      "val_f1": 0.24489917297781527,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 5,
+      "val_f1": 0.4139399132422408,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 6,
+      "val_f1": 0.4295725963765861,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 7,
+      "val_f1": 0.5536501263710367,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 8,
+      "val_f1": 0.6029256220208953,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 9,
+      "val_f1": 0.6290211249328952,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 10,
+      "val_f1": 0.681855172276292,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 11,
+      "val_f1": 0.7099504859369778,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 12,
+      "val_f1": 0.8297170343806598,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 13,
+      "val_f1": 0.8538930113285464,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 14,
+      "val_f1": 0.862479714376913,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 15,
+      "val_f1": 0.8764455774061984,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 16,
+      "val_f1": 0.8957836542507367,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 17,
+      "val_f1": 0.8844019462446113,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 18,
+      "val_f1": 0.914451263099705,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 19,
+      "val_f1": 0.8835894449119808,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 20,
+      "val_f1": 0.9112521948108958,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 21,
+      "val_f1": 0.9073792950043447,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 22,
+      "val_f1": 0.8942370271798032,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 23,
+      "val_f1": 0.9052275041650264,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 24,
+      "val_f1": 0.9168618751835942,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 25,
+      "val_f1": 0.916798008372781,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 26,
+      "val_f1": 0.9087931906862955,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 27,
+      "val_f1": 0.9109482957081809,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 28,
+      "val_f1": 0.9101035867350868,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 29,
+      "val_f1": 0.9143898550994588,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    },
+    {
+      "epoch": 30,
+      "val_f1": 0.9116715482176974,
+      "dwa_weights": {
+        "phq9": 1.0
+      }
+    }
+  ]
+}
